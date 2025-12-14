@@ -1,0 +1,46 @@
+label,query
+unsupervised learning,unsupervised learning representation
+supervised learning,supervised learning neural network
+self-supervised learning,self-supervised learning contrastive
+reinforcement learning,deep reinforcement learning
+meta learning,meta learning few-shot
+continual learning,continual learning catastrophic forgetting
+computer vision,computer vision deep learning
+image recognition,image recognition neural network
+object detection,object detection YOLO transformer
+3D vision,3D vision point cloud
+neural rendering,neural rendering NeRF
+LLM,large language model LLM
+alignment,LLM alignment safety
+instruction tuning,instruction tuning language model
+RLHF,reinforcement learning from human feedback
+DPO,direct preference optimization DPO
+hallucination detection,hallucination detection large language model
+prompt engineering,prompt engineering large language model
+long-context modeling,long context language model
+generative models,deep generative models
+variational autoencoder,variational autoencoder VAE
+diffusion model,diffusion model denoising
+flow matching,flow matching generative model
+generative adversarial network,generative adversarial network GAN
+consistency model,consistency model diffusion
+video generation,video generation diffusion model
+speech recognition,speech recognition transformer
+vision-language model,vision language model CLIP
+video understanding,video understanding transformer
+multimodal learning,multimodal representation learning
+agent AI,autonomous agent large language model
+web agent,web agent LLM
+embodied AI,embodied AI robot learning
+model optimization,neural network optimization
+quantization,neural network quantization
+distillation,knowledge distillation neural network
+LoRA,low lank adaptation LoRA
+causal inference,causal inference machine learning
+causal representation learning,causal representation learning
+robustness,adversarial robustness deep learning
+explainable AI,explainable artificial intelligence XAI
+robotics,robotics deep learning
+healthcare,healthcare artificial intelligence
+recommendation,recommendation system
+machine translation,machine translation ai
